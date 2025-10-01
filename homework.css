@@ -1,0 +1,519 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@200..800&display=swap');
+.teg{
+    width: 1200px;
+    height: 30px;
+    background: rgba(56, 50, 48, 1);
+    margin: auto;
+   
+}
+
+.col{
+    color: white;
+    display: flex;
+
+}
+.pi{
+color: rgba(255, 255, 255, 1);
+font-family: IBM Plex Mono;
+font-size: 11px;
+font-weight: 400;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+margin-left: 100px;
+}
+.ip{
+color: rgba(255, 255, 255, 1);
+font-family: IBM Plex Mono;
+font-size: 11px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+text-transform: uppercase;
+margin-left: 849px;
+}
+.ti{
+color: rgba(255, 255, 255, 1);
+
+font-family: IBM Plex Mono;
+font-size: 11px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+margin-left: 20px;
+
+}
+
+.log{
+    width: 1200px;
+    height: 61px;
+    display: flex;
+    background: rgba(254, 253, 252, 1);
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.it{
+    margin-left: 100px;
+}
+.rt{
+    margin-left: 230px;
+}
+.text{
+    
+width:  1100px;
+height: 77px;
+color: rgba(0, 0, 0, 1);
+
+font-family: EB Garamond;
+font-size: 48px;
+font-weight: 400;
+line-height: 76.8px;
+letter-spacing: 3.2px;
+text-align: left;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 50px;
+}
+.foto{
+    margin-top: 50px;
+}
+.text2{
+    /* Unbranded luxury-grade essentials from the same manufacturers as your favorite brands. No logos, no markups. */
+width: 650px;
+height: 144px;
+color: rgba(0, 0, 0, 1);
+
+font-family: EB Garamond;
+font-size: 34px;
+font-weight: 400;
+line-height: 48px;
+letter-spacing: 2px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+margin: auto;
+margin-top: 78px;
+
+}
+.te{
+    /* Learn More */
+width: 76px;
+height: 14px;
+color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 14px;
+letter-spacing: 0%;
+text-align: left;
+
+}
+.lin{
+width: 70px;
+height: 1px;
+background: rgba(0, 0, 0, 1);
+margin-top: -10px;
+}
+
+.cont{
+    margin-left: 562px;
+    margin-top: 100px;
+}
+
+.box{
+    /* Rectangle */
+width: 1200px;
+height: 80px;
+background: rgba(249, 247, 244, 1);
+margin-top: 86px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;
+}
+
+.fff{
+    margin-top: 100px;
+    margin-left: 80px;
+}
+
+.text1{
+    color: rgba(0, 0, 0, 1);
+
+font-family: EB Garamond;
+font-size: 25px;
+font-weight: 400;
+line-height: 33.6px;
+letter-spacing: 0.7px;
+text-align: left;
+margin-left: 80px;
+margin-top: 7px;
+}
+
+.ger{
+    color: rgba(85, 85, 85, 1);
+
+font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 22.4px;
+letter-spacing: 0%;
+text-align: left;
+margin-left: 80px;
+margin-top: px;
+
+}
+
+
+.ff{
+    width: 1200px;
+    height: 1000px;
+    position: relative;
+}
+
+.f{
+     position: absolute;
+     top: 100px;
+     left: 620px;
+}
+.ww{
+    color: rgba(0, 0, 0, 1);
+
+font-family: EB Garamond;
+font-size: 25px;
+font-weight: 400;
+line-height: 33.6px;
+letter-spacing: 0.7px;
+text-align: left;
+position: absolute;
+top: 450px;
+left: 620px;
+}
+.qq{
+    color: rgba(85, 85, 85, 1);
+
+font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 22.4px;
+letter-spacing: 0%;
+text-align: left;
+position: absolute;
+top: 490px;
+left: 620px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+  line-height: 1.5;
+}
+
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.btn {
+  background: #fff;
+  border: 1px solid #111;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: 0.3s;
+  margin-left: 80px;
+}
+
+.btn:hover {
+  background: blue;
+  color: #fff;
+}
+
+
+.new-arrivals {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px 60px;
+  gap: 40px;
+}
+
+.new-arrivals .text-block {
+  max-width: 300px;
+}
+
+.products {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  width: 250px;
+  border-radius: 6px;
+  position: relative;
+  background: #fff;
+  padding: 5px;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.card p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.card .price {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #fff;
+  color: red;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 3px;
+  
+}
+
+
+.quick {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 6px;
+  border: 1px solid #111;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 3px;
+}
+
+.quick:hover {
+  background: red;
+  color: #fff;
+}
+
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  width: 90%;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #ccc;
+}
+
+.icon {
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+
+.refresh-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.refresh-grid .big-img {
+  grid-row: span 2;
+}
+
+.refresh-grid .big-img img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.refresh-grid .cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+
+.xd {
+ color: rgba(56, 50, 48, 1);
+
+font-family: EB Garamond;
+font-size: 28px;
+font-weight: 400;
+line-height: 38.4px;
+letter-spacing: 0.8px;
+text-align: left;
+  margin-top: 70px;
+  border-top: 1px solid #ddd;
+}
+
+.foty{
+  margin-top: 21px;
+  display: flex;
+  gap: 10px;
+}
+.q{
+  color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+margin-top: 7px;
+}
+.po{
+  display: flex;
+  gap: 80px;
+}
+.w{
+  margin-left: -20px;
+  margin-top: 7px;
+color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 11px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+.e{
+margin-left: 50px;
+margin-top: 7px;
+color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+}
+.r{
+  margin-left: 33px;
+  margin-top: 7px;
+  color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+
+.t{
+margin-left: 30px;
+margin-top: 7px;
+color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+}
+.y{
+  margin-left: 20px;
+  margin-top: 7px;
+  color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 12px;
+letter-spacing: 0%;
+text-align: left;
+}
+.gg{
+  margin-top: 151px;
+
+}
+.iv{
+  margin-left: 40px;
+}
+.tex{ 
+ margin-left: 550px;
+ margin-top: -70px;
+ color: rgba(0, 0, 0, 1);
+
+font-family: EB Garamond;
+font-size: 25px;
+font-weight: 400;
+line-height: 33.6px;
+letter-spacing: 0.7px;
+text-align: left;
+}
+.p{
+  
+  display: flex;
+  color: rgba(0, 0, 0, 1);
+  
+  font-family: EB Garamond;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 33.6px;
+  letter-spacing: 0.7px;
+  text-align: left;
+}
+.i{
+  display: flex;
+  color: rgba(85, 85, 85, 1);
+  
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+.image {
+  margin-left: 550px;
+}
